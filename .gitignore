@@ -1,0 +1,4 @@
+venv38
+yolov*.pt
+__pycache__/
+*.pyc

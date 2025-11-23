@@ -24,7 +24,7 @@ while True:
         break
 
     # YOLO Inferenz
-    results = model(frame)
+    results = model(frame, device="cpu")  # oder "cuda" für GPU
 
     # Ergebnisse auf Frame zeichnen
     annotated_frame = results[0].plot()
